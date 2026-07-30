@@ -12,6 +12,7 @@
 - Passionate about writing clean, maintainable, self-documenting code and building high-throughput applications.
 - Focused on backend architecture, scalability, security, and modern cloud-native engineering practices.
 - Committed to continuous learning, open-source development, and professional growth.
+
   ---
 
   ### Tech Stack
