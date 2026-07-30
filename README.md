@@ -29,13 +29,6 @@
   #### DevOps & Tools
   ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
-  ---
 
-  ### GitHub Stats
-
-  ![Santhosh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=santhosh2002m&show_icons=true&theme=dark)
-  ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=santhosh2002m&layout=compact&theme=dark)
-
-  ---
 
   Connect: [Email](mailto:santhosh2002.20@gmail.com) | [GitHub](https://github.com/santhosh2002m)
