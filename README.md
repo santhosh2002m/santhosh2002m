@@ -1,5 +1,6 @@
-<h1 align="center">Hi, I'm Santhosh M</h1>h1>
-<h3 align="center">Backend Engineer | Node.js | Microservices | Distributed Systems</h3>h3>
+# Hi, I'm Santhosh M
+
+### Backend Engineer | Node.js | Microservices | Distributed Systems
 
 ---
 
@@ -32,10 +33,8 @@
 
           ### GitHub Stats
 
-          <p align="center">
-            <img src="https://github-readme-stats.vercel.app/api?username=santhosh2002m&show_icons=true&theme=dark" alt="Santhosh's GitHub Stats" />
-              <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=santhosh2002m&layout=compact&theme=dark" alt="Top Languages" />
-          </p>p>
+          ![Santhosh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=santhosh2002m&show_icons=true&theme=dark)
+          ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=santhosh2002m&layout=compact&theme=dark)
 
           ---
 
